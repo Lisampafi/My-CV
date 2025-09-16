@@ -1,0 +1,113 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #00b6c4;
+    font-family: Arial, sans-serif; /* Added for better typography */
+}
+
+.container {
+    background: white; 
+    max-width: 800px;
+    margin: 60px auto;
+    min-height: 1350px; /* Changed from height to min-height for flexibility */
+    padding: 20px;
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.3);
+}
+
+.header {
+    text-align: center;
+}
+
+.header h1 {
+    margin-bottom: 10px;
+}
+
+.header h3 {
+    text-transform: uppercase;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.img-area {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 25px auto;
+    border: 15px groove deepskyblue;
+}
+
+.img-area img {
+    width: 100%;
+    height: 100%; /* Added to maintain aspect ratio */
+    object-fit: cover; /* Ensures image fills the circle properly */
+}
+
+.main {
+    display: flex;
+    flex-wrap: wrap;
+    /* Removed problematic positioning */
+}
+
+.left {
+    flex: 1;
+    padding: 30px;
+}
+
+.left p {
+    line-height: 2;
+}
+
+.left ul li {
+    line-height: 2;
+}
+
+h2 {
+    background: #00b6c4;
+    padding: 15px;
+    color: #fff;
+    margin: 30px 0;
+    font-size: 20px;
+    border-radius: 0 50px 50px 0;
+}
+
+/* Removed .centre selector as it wasn't being used */
+
+.right {
+    flex: 1;
+    padding: 30px;
+}
+
+/* Fixed the duplicate h2 styling - removed .h2 selector */
+.right h2 {
+    margin-bottom: 15px;
+}
+
+.right p {
+    line-height: 2;
+}
+
+.right ul li {
+    line-height: 2;
+}
+
+/* Fixed the .p selector - changed to a class that can be applied to elements */
+.indent {
+    margin-left: 20px; /* Replaced positioning with margin for better layout */
+}
+
+/* Added media query for responsiveness */
+@media screen and (max-width: 768px) {
+    .main {
+        flex-direction: column;
+    }
+    
+    .container {
+        margin: 20px auto;
+        min-height: auto;
+    }
+}
